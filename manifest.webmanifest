@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "Weeknesia",
+  "short_name": "Weeknesia",
+  "lang": "en",
+  "description": "Five goals, one week at a time.",
+  "display": "standalone",
+  "background_color": "#fbf8f9",
+  "theme_color": "#fffafa",
+  "icons": [
+    {
+      "src": "./sakura.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
